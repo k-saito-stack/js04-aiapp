@@ -1,0 +1,13 @@
+# Secrets
+js/config.js
+
+# Local environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/

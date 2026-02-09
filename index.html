@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>AI活用アプリ - 俳句作成</title>
+    <!-- jQuery読み込み -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- axios読み込み -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!-- CSS読み込み -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+    <h1>AIチャットボット - 俳句作成</h1>
+</header>
+<main>
+    <div id="response">俳句に使う単語をひとつ教えてください。</div>
+    <textarea
+        id="user-input"
+        placeholder="単語をを入力..."
+    ></textarea>
+    <ul>
+        <li id="send">送信</li>
+    </ul>
+</main>
+
+<script type="module" src="js/script.js"></script>
+</body>
+</html>
